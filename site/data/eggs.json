@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-18T03:46+00:00",
+  "version": "2026-12-18T17:20+00:00",
   "stats": {
     "gold": 4,
     "silver": 15,
@@ -185,8 +185,8 @@
       "vendor": "Google Gemini",
       "category": "api-quota",
       "score": 68.5,
-      "summary": "Google AI Studio 注册即取 API Key，gemini-4-hydrogen、gemini-nano-banana-3、gemini-4-neon、gemini-api-docs-mcp.dev、gemini-4、gemini-4-carbon 等 15 款 免费调用",
-      "content": "Google Gemini API 官方文档自动探测（2026-12-18 快照）。\n\n- **免费层**：Free Tier，指定模型完全免费\n- **免费模型**：gemini-4-hydrogen、gemini-nano-banana-3、gemini-4-neon、gemini-api-docs-mcp.dev、gemini-4、gemini-4-carbon 等 15 款\n- **速率限制**：免费层 15 RPM（每分钟请求数），1500 RPD（每天请求数）\n- **上下文**：最高 1M tokens（视模型而定）\n\n使用步骤：\n\n1. 打开 [Google AI Studio](https://aistudio.google.com/apikey) 登录 Google 账号\n2. 点击「Create API Key」创建免费 API Key\n3. 调用标注「Free」的模型即可，不扣费\n\n**注意**：免费层有 RPM/RPD 限制，超出后需等待重置或升级到付费层；免费模型清单以 [官方文档](https://ai.google.dev/gemini-api/docs/models) 实时标注为准。本条目由自动抓取生成，未人工实测。",
+      "summary": "Google AI Studio 注册即取 API Key，gemini-4-hydrogen、gemini-nano-banana-3、gemini-4-neon、gemini-helium、gemini-api-docs-mcp.dev、gemini-4 等 15 款 免费调用",
+      "content": "Google Gemini API 官方文档自动探测（2026-12-18 快照）。\n\n- **免费层**：Free Tier，指定模型完全免费\n- **免费模型**：gemini-4-hydrogen、gemini-nano-banana-3、gemini-4-neon、gemini-helium、gemini-api-docs-mcp.dev、gemini-4 等 15 款\n- **速率限制**：免费层 15 RPM（每分钟请求数），1500 RPD（每天请求数）\n- **上下文**：最高 1M tokens（视模型而定）\n\n使用步骤：\n\n1. 打开 [Google AI Studio](https://aistudio.google.com/apikey) 登录 Google 账号\n2. 点击「Create API Key」创建免费 API Key\n3. 调用标注「Free」的模型即可，不扣费\n\n**注意**：免费层有 RPM/RPD 限制，超出后需等待重置或升级到付费层；免费模型清单以 [官方文档](https://ai.google.dev/gemini-api/docs/models) 实时标注为准。本条目由自动抓取生成，未人工实测。",
       "link": "https://ai.google.dev/gemini-api/docs/models",
       "tags": {
         "duration": "longterm",
@@ -223,8 +223,8 @@
       "vendor": "Groq",
       "category": "api-quota",
       "score": 68.5,
-      "summary": "注册即取 API Key，llama-3.1-8b-instant、llama-3.3-70b-versatile、meta-llama、llama-prompt-guard-2-22m、llama-prompt-guard-2-86m、llama-3.1-8b-instant-price 等 22 款 免费调用，LPU 高速推理",
-      "content": "Groq 官方 API/文档自动探测（2026-12-18 快照）。\n\n- **免费层**：所有模型免费调用，注册即取 API Key\n- **覆盖模型**：llama-3.1-8b-instant、llama-3.3-70b-versatile、meta-llama、llama-prompt-guard-2-22m、llama-prompt-guard-2-86m、llama-3.1-8b-instant-price 等 22 款\n- **推理速度**：LPU 芯片加速，tokens/s 远超传统 GPU\n- **速率限制**：免费层约 30 RPM（每分钟请求数），并发 1\n- **功能**：Chat Completion、JSON Mode、Function Calling、Whisper 语音转文字\n\n使用步骤：\n\n1. 打开 [Groq Console](https://console.groq.com/) 注册账号\n2. 在 API Keys 页面创建免费 API Key\n3. 调用 Groq API（OpenAI 兼容格式，base_url=https://api.groq.com/openai/v1）即可\n\n**注意**：免费层有 RPM 限制，超出后返回 429；模型清单以 [官方文档](https://console.groq.com/docs/models) 为准。本条目由自动抓取生成，未人工实测。",
+      "summary": "注册即取 API Key，llama-3.1-8b-instant、llama-3.3-70b-versatile、meta-llama、llama-prompt-guard-2-22m、llama-prompt-guard-2-86m、gemma2-9b-it 等 22 款 免费调用，LPU 高速推理",
+      "content": "Groq 官方 API/文档自动探测（2026-12-18 快照）。\n\n- **免费层**：所有模型免费调用，注册即取 API Key\n- **覆盖模型**：llama-3.1-8b-instant、llama-3.3-70b-versatile、meta-llama、llama-prompt-guard-2-22m、llama-prompt-guard-2-86m、gemma2-9b-it 等 22 款\n- **推理速度**：LPU 芯片加速，tokens/s 远超传统 GPU\n- **速率限制**：免费层约 30 RPM（每分钟请求数），并发 1\n- **功能**：Chat Completion、JSON Mode、Function Calling、Whisper 语音转文字\n\n使用步骤：\n\n1. 打开 [Groq Console](https://console.groq.com/) 注册账号\n2. 在 API Keys 页面创建免费 API Key\n3. 调用 Groq API（OpenAI 兼容格式，base_url=https://api.groq.com/openai/v1）即可\n\n**注意**：免费层有 RPM 限制，超出后返回 429；模型清单以 [官方文档](https://console.groq.com/docs/models) 为准。本条目由自动抓取生成，未人工实测。",
       "link": "https://console.groq.com/docs/models",
       "tags": {
         "duration": "longterm",
@@ -318,8 +318,8 @@
       "vendor": "腾讯云混元",
       "category": "token",
       "score": 64.0,
-      "summary": "首次开通即获免费资源包，Hunyuan-a13b、Hunyuan-role-latest、Hunyuan-translation 等模型共 100 万 tokens，有效期 1 年",
-      "content": "腾讯云混元官方定价文档自动探测（2026-12-18 快照）。\n\n- **免费福利**：首次开通混元大模型服务后，系统自动发放免费体验额度\n- **覆盖模型**：Hunyuan-a13b、Hunyuan-role-latest、Hunyuan-translation\n- **免费额度**：共 **100 万 tokens**（共享消耗）\n- **有效期**：自开通服务之日起 **1 年**，未使用完过期作废\n- **获取条件**：腾讯云账号 + 个人实名认证，首次点击「立即使用」\n- **计费方式**：后付费，优先扣减免费资源包，超出后按量计费\n\n使用步骤：\n\n1. 打开 [腾讯云混元控制台](https://console.cloud.tencent.com/hunyuan) 登录\n2. 完成个人实名认证\n3. 首次单击「立即使用」开通服务，系统自动发放免费资源包\n4. 调用混元 API（OpenAI 兼容格式）即可，优先扣减免费额度\n\n**注意**：免费额度仅限首次开通，1 年有效期；资源包共享消耗，用完后按量计费。本条目由自动抓取生成，未人工实测。",
+      "summary": "首次开通即获免费资源包，hunyuan-catalog 等模型共 100 万 tokens，有效期 1 年",
+      "content": "腾讯云混元官方定价文档自动探测（2026-12-18 快照）。\n\n- **免费福利**：首次开通混元大模型服务后，系统自动发放免费体验额度\n- **覆盖模型**：hunyuan-catalog\n- **免费额度**：共 **100 万 tokens**（共享消耗）\n- **有效期**：自开通服务之日起 **1 年**，未使用完过期作废\n- **获取条件**：腾讯云账号 + 个人实名认证，首次点击「立即使用」\n- **计费方式**：后付费，优先扣减免费资源包，超出后按量计费\n\n使用步骤：\n\n1. 打开 [腾讯云混元控制台](https://console.cloud.tencent.com/hunyuan) 登录\n2. 完成个人实名认证\n3. 首次单击「立即使用」开通服务，系统自动发放免费资源包\n4. 调用混元 API（OpenAI 兼容格式）即可，优先扣减免费额度\n\n**注意**：免费额度仅限首次开通，1 年有效期；资源包共享消耗，用完后按量计费。本条目由自动抓取生成，未人工实测。",
       "link": "https://cloud.tencent.com/document/product/1729/97731",
       "tags": {
         "duration": "limited",
