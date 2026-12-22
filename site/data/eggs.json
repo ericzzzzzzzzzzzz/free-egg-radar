@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22T05:21+00:00",
+  "version": "2026-12-22T18:41+00:00",
   "stats": {
     "gold": 4,
     "silver": 15,
@@ -105,12 +105,12 @@
     },
     {
       "id": "openrouter-free-2026-12-22",
-      "title": "OpenRouter 免费模型池（18 款 $0 模型）",
+      "title": "OpenRouter 免费模型池（19 款 $0 模型）",
       "vendor": "OpenRouter",
       "category": "api-quota",
       "score": 72.5,
-      "summary": "官方 API 实时探测：当前 18 款模型输入/输出均免费",
-      "content": "OpenRouter 聚合网关免费模型池，由官方公开 API 自动探测（2026-12-22 快照）。\n\n- 免费模型数：**18 款**（pricing 均为 $0）\n- 代表模型：Prime Intellect: INTELLECT-4 (free)、Google: Lyria 4、ScaleDown: Toolcall Fast (free)、Recursive: Flint Latest (free)、Recursive: Flint 1.1 (free)、ScaleDown: Toolcall (free)、LiquidAI: LFM3-1.7B (free)、NVIDIA: Nemotron 3.5 Super VL (free)、Z.ai: GLM Latest (free)、Z.ai: GLM 5.3 (free)、NVIDIA: Nemotron 3.5 Lightning (free)、NVIDIA: Nemotron 3 Ultra (free) 等 18 款\n- 接入：OpenAI 兼容 API，注册创建 Key 后调用 `:free` 后缀模型\n\n使用步骤：\n\n1. 打开 [OpenRouter 免费模型页](https://openrouter.ai/models?max_price=0) 筛选 Free\n2. 注册并创建 API Key\n3. 调用标注 Free 的模型即可\n\n**注意**：免费模型上下架频繁，额度与限速以模型页实时标注为准；本条目由自动抓取生成，未人工实测。",
+      "summary": "官方 API 实时探测：当前 19 款模型输入/输出均免费",
+      "content": "OpenRouter 聚合网关免费模型池，由官方公开 API 自动探测（2026-12-22 快照）。\n\n- 免费模型数：**19 款**（pricing 均为 $0）\n- 代表模型：Prime Intellect: INTELLECT-4 (free)、Google: Lyria 4、ScaleDown: Toolcall Fast (free)、Recursive: Flint Latest (free)、Recursive: Flint 1.1 (free)、ScaleDown: Toolcall (free)、LiquidAI: LFM3-1.7B (free)、Particle AI: Particle-1 (free)、NVIDIA: Nemotron 3.5 Super VL (free)、Z.ai: GLM Latest (free)、Z.ai: GLM 5.3 (free)、NVIDIA: Nemotron 3.5 Lightning (free) 等 19 款\n- 接入：OpenAI 兼容 API，注册创建 Key 后调用 `:free` 后缀模型\n\n使用步骤：\n\n1. 打开 [OpenRouter 免费模型页](https://openrouter.ai/models?max_price=0) 筛选 Free\n2. 注册并创建 API Key\n3. 调用标注 Free 的模型即可\n\n**注意**：免费模型上下架频繁，额度与限速以模型页实时标注为准；本条目由自动抓取生成，未人工实测。",
       "link": "https://openrouter.ai/models?max_price=0",
       "tags": {
         "duration": "longterm",
@@ -318,8 +318,8 @@
       "vendor": "腾讯云混元",
       "category": "token",
       "score": 64.0,
-      "summary": "首次开通即获免费资源包，hunyuan-catalog 等模型共 100 万 tokens，有效期 1 年",
-      "content": "腾讯云混元官方定价文档自动探测（2026-12-22 快照）。\n\n- **免费福利**：首次开通混元大模型服务后，系统自动发放免费体验额度\n- **覆盖模型**：hunyuan-catalog\n- **免费额度**：共 **100 万 tokens**（共享消耗）\n- **有效期**：自开通服务之日起 **1 年**，未使用完过期作废\n- **获取条件**：腾讯云账号 + 个人实名认证，首次点击「立即使用」\n- **计费方式**：后付费，优先扣减免费资源包，超出后按量计费\n\n使用步骤：\n\n1. 打开 [腾讯云混元控制台](https://console.cloud.tencent.com/hunyuan) 登录\n2. 完成个人实名认证\n3. 首次单击「立即使用」开通服务，系统自动发放免费资源包\n4. 调用混元 API（OpenAI 兼容格式）即可，优先扣减免费额度\n\n**注意**：免费额度仅限首次开通，1 年有效期；资源包共享消耗，用完后按量计费。本条目由自动抓取生成，未人工实测。",
+      "summary": "首次开通即获免费资源包，Hunyuan-a13b、Hunyuan-role-latest、Hunyuan-translation 等模型共 100 万 tokens，有效期 1 年",
+      "content": "腾讯云混元官方定价文档自动探测（2026-12-22 快照）。\n\n- **免费福利**：首次开通混元大模型服务后，系统自动发放免费体验额度\n- **覆盖模型**：Hunyuan-a13b、Hunyuan-role-latest、Hunyuan-translation\n- **免费额度**：共 **100 万 tokens**（共享消耗）\n- **有效期**：自开通服务之日起 **1 年**，未使用完过期作废\n- **获取条件**：腾讯云账号 + 个人实名认证，首次点击「立即使用」\n- **计费方式**：后付费，优先扣减免费资源包，超出后按量计费\n\n使用步骤：\n\n1. 打开 [腾讯云混元控制台](https://console.cloud.tencent.com/hunyuan) 登录\n2. 完成个人实名认证\n3. 首次单击「立即使用」开通服务，系统自动发放免费资源包\n4. 调用混元 API（OpenAI 兼容格式）即可，优先扣减免费额度\n\n**注意**：免费额度仅限首次开通，1 年有效期；资源包共享消耗，用完后按量计费。本条目由自动抓取生成，未人工实测。",
       "link": "https://cloud.tencent.com/document/product/1729/97731",
       "tags": {
         "duration": "limited",
