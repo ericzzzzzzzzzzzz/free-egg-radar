@@ -1,11 +1,11 @@
 {
-  "version": "2026-12-31T04:51+00:00",
+  "version": "2026-12-31T19:27+00:00",
   "stats": {
     "gold": 4,
-    "silver": 15,
+    "silver": 14,
     "copper": 8,
-    "total": 27,
-    "expired": 10
+    "total": 26,
+    "expired": 11
   },
   "eggs": [
     {
@@ -140,25 +140,6 @@
       "published_at": "2026-12-31",
       "updated_at": "2026-12-31",
       "source": "siliconflow"
-    },
-    {
-      "id": "tencent-tokenhub-newuser-202608",
-      "title": "腾讯云 TokenHub 新人免费体验包",
-      "vendor": "腾讯云 TokenHub",
-      "category": "token",
-      "score": 70,
-      "summary": "语言与多模态理解模型各 100 万 Tokens（1 年）",
-      "content": "腾讯云大模型服务平台 TokenHub 新用户免费体验包，官方文档明确口径。\n\n- 额度：**语言/多模态理解模型各 100 万 Tokens**，有效期 1 年\n- 附加：HY-Image-V3.0 生图 50 次、生视频 50 积分、混元 3D 100 积分\n- 限制：每账号每模型限领一次\n\n领取：登录 TokenHub 控制台完成实名 → 模型广场点「新用户福利免费体验」→ 勾选模型立即领取。\n\n**注意**：活动截至 2026-12-31，到期未用部分自动失效。",
-      "link": "https://cloud.tencent.com/product/tokenhub",
-      "tags": {
-        "duration": "limited",
-        "region": "cn"
-      },
-      "expired": false,
-      "expiry_date": "2026-12-31T23:59:59+08:00",
-      "published_at": "2026-08-31",
-      "updated_at": "2026-08-31",
-      "source": "seed"
     },
     {
       "id": "cohere-trial-2026-12-31",
@@ -523,6 +504,25 @@
     }
   ],
   "expired": [
+    {
+      "id": "tencent-tokenhub-newuser-202608",
+      "title": "腾讯云 TokenHub 新人免费体验包",
+      "vendor": "腾讯云 TokenHub",
+      "category": "token",
+      "score": 70,
+      "summary": "语言与多模态理解模型各 100 万 Tokens（1 年）",
+      "content": "腾讯云大模型服务平台 TokenHub 新用户免费体验包，官方文档明确口径。\n\n- 额度：**语言/多模态理解模型各 100 万 Tokens**，有效期 1 年\n- 附加：HY-Image-V3.0 生图 50 次、生视频 50 积分、混元 3D 100 积分\n- 限制：每账号每模型限领一次\n\n领取：登录 TokenHub 控制台完成实名 → 模型广场点「新用户福利免费体验」→ 勾选模型立即领取。\n\n**注意**：活动截至 2026-12-31，到期未用部分自动失效。",
+      "link": "https://cloud.tencent.com/product/tokenhub",
+      "tags": {
+        "duration": "limited",
+        "region": "cn"
+      },
+      "expired": true,
+      "expiry_date": "2026-12-31T23:59:59+08:00",
+      "published_at": "2026-08-31",
+      "updated_at": "2026-08-31",
+      "source": "seed"
+    },
     {
       "id": "zhipu-codingplan-flash-zcode-202609",
       "title": "智谱 Coding Plan 夜间畅蹬",
